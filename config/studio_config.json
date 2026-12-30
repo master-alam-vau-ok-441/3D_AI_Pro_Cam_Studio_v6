@@ -1,0 +1,10 @@
+{
+  "app_name": "3D AI Pro Cam",
+  "version": "v6-studio",
+  "output": { "width": 640, "height": 480, "fps": 24 },
+  "top_nav": ["Background", "IMG To VID", "3D Models", "Gallery", "CAM Effect", "LIVE CAM", "IDENTITY HUB"],
+  "bottom_bar": ["Image", "Audio", "Playlist", "Trans", "Text", "Draw", "Time"],
+  "favorites": ["Normal", "Mirror", "Sharpen", "HDR Enhance", "Cartoon"],
+  "scene_slots": 6,
+  "logo_in_minicam": false
+}
