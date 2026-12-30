@@ -1,0 +1,6 @@
+@echo off
+cd /d "%~dp0.."
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+pyinstaller --noconfirm --onefile --windowed --name "3D_AI_Pro_Cam_Studio_v6" --collect-all PySide6 app.py
+pause
